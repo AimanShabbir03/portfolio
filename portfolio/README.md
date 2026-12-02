@@ -1,4 +1,4 @@
-# Aiman Shabbir - Portfolio (Task 2)
+# Portfolio 
 
 Fully responsive single-page portfolio built with semantic HTML5, CSS Grid/Flexbox, media queries and a small vanilla JavaScript mobile menu.
 
